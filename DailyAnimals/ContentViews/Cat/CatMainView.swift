@@ -1,18 +1,18 @@
 //
-//  ContentView.swift
+//  CatMainView.swift
 //  DailyAnimals
 //
-//  Created by Ryan Ferguson on 4/13/26.
+//  Created by Ryan Ferguson on 4/15/26.
 //
 
 import SwiftUI
 
-struct ContentView: View {
+struct CatMainView: View {
     @State private var catImageURL: URL? = nil
     @State private var catFact: String? = nil
     @State private var showSaveSheet: Bool = false
     @State private var showCollection: Bool = false
-    @State private var cats: [Cat] = []
+    @Binding var cats: [Cat]
 
     var body: some View {
         NavigationStack {
@@ -60,7 +60,7 @@ struct ContentView: View {
             }
             .sheet(isPresented: $showSaveSheet) {
                 if let url = catImageURL, let fact = catFact {
-                        SaveSheet(imageURL: url, fact: fact, cats: $cats)
+                        CatSaveSheet(imageURL: url, fact: fact, cats: $cats)
                     }
             }
             .navigationDestination(isPresented: $showCollection) {
@@ -78,7 +78,4 @@ struct ContentView: View {
             catFact = fact
         }
     }
-}
-#Preview {
-    ContentView()
 }

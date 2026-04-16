@@ -65,7 +65,7 @@ struct CatDetailSheet: View {
             .frame(maxHeight: 400)
 
             Text(cat.fact)
-                .font(.body)
+                .font(.title)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal)
 

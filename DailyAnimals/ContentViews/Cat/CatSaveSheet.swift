@@ -1,13 +1,13 @@
 //
-//  SaveSheet.swift
+//  CatSaveSheet.swift
 //  DailyAnimals
 //
-//  Created by Ryan Ferguson on 4/13/26.
+//  Created by Ryan Ferguson on 4/15/26.
 //
 
 import SwiftUI
 
-struct SaveSheet: View {
+struct CatSaveSheet: View {
     let imageURL: URL
     let fact: String
     @Binding var cats: [Cat]

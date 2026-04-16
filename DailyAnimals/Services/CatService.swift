@@ -1,8 +1,8 @@
 //
-//  Service.swift
+//  CatService.swift
 //  DailyAnimals
 //
-//  Created by Ryan Ferguson on 4/13/26.
+//  Created by Ryan Ferguson on 4/15/26.
 //
 
 import SwiftUI
@@ -31,7 +31,7 @@ class CatService {
             let result = try JSONDecoder().decode(CatFact.self, from: data)
             return result.fact
         } catch {
-            print("Error fetching cat: \(error)")
+            print("Error fetching catfact: \(error)")
         }
 
         return nil
